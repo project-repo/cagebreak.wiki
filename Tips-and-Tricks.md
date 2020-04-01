@@ -18,7 +18,7 @@ achieve this, see [the Arch Linux wiki page](https://wiki.archlinux.org/index.ph
 # Getting firefox to run under wayland
 
 In order to activate wayland support for firefox the following
-too environment variables must be set:
+two environment variables must be set:
 
   * `MOZ_USE_WAYLAND=1`
   * `GDK_BACKEND=wayland`
