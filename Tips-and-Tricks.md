@@ -25,8 +25,8 @@ two environment variables must be set:
 
 # Cagebreak -s output
 
-`cagebreak -s` output is relative to the environment in which it is called.
+The output of `cagebreak -s` is relative to the environment in which it is called.
 
-When invoked inside of a cagebreak session, `cagebreak -s` will display inputs and outputs as they appear to this cagebreak instance.
+When invoked inside of a different cagebreak session, `cagebreak -s` will display inputs and outputs as they appear to this (nested) cagebreak instance.
 
-Invoke `cagebrak -s` from the TTY if you want to display native hardware devices.
+Invoke `cagebrake -s` from the TTY if you want to display native hardware devices.
