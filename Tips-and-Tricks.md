@@ -22,3 +22,11 @@ two environment variables must be set:
 
   * `MOZ_USE_WAYLAND=1`
   * `GDK_BACKEND=wayland`
+
+# Cagebreak -s output
+
+Cagebreak -s output is relative to the environment in which it is called.
+
+When invoked inside of a cagebreak session, cagebreak -s will display inputs and outputs as they appear to this cagebreak instance.
+
+Invoke cagebrak -s from the TTY if you want to display native hardware devices.
