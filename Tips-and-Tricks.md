@@ -29,4 +29,4 @@ The output of `cagebreak -s` is relative to the environment in which it is calle
 
 When invoked inside of a different cagebreak session, `cagebreak -s` will display inputs and outputs as they appear to this (nested) cagebreak instance.
 
-Invoke `cagebrake -s` from the TTY if you want to display native hardware devices.
+Invoke `cagebreak -s` from the TTY if you want to display native hardware devices.
