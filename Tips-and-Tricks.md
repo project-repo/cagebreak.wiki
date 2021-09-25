@@ -25,7 +25,7 @@ two environment variables must be set:
 
 # Cagebreak -s output
 
-Cagebreak -s output is relative to the environment in which it is called.
+`cagebreak -s` output is relative to the environment in which it is called.
 
 When invoked inside of a cagebreak session, `cagebreak -s` will display inputs and outputs as they appear to this cagebreak instance.
 
